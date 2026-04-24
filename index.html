@@ -54,7 +54,7 @@
         /* Header Layout */
         header {
             background: linear-gradient(to right, #ffffff, var(--sidebar-bg));
-            padding: 28px 40px 18px; /* Slightly reduced */
+            padding: 24px 40px 14px; /* Reduced vertical padding */
             display: flex;
             flex-direction: column;
             border-bottom: 1px solid var(--border-light);
@@ -62,7 +62,7 @@
         }
 
         .name-title {
-            margin-bottom: 10px; /* Slightly reduced */
+            margin-bottom: 8px; /* Reduced */
         }
 
         h1 {
@@ -87,7 +87,7 @@
         .contact-grid {
             display: flex;
             flex-wrap: wrap;
-            gap: 12px 24px;
+            gap: 10px 24px; /* Slightly reduced gap */
             font-size: 10.5px; 
             font-weight: 500;
             color: var(--secondary-text);
@@ -116,7 +116,7 @@
         /* Sidebar Styling */
         .sidebar {
             background-color: var(--sidebar-bg);
-            padding: 24px 25px 24px 35px; /* Slightly reduced */
+            padding: 20px 25px 20px 35px; /* Reduced vertical padding */
             border-right: 1px solid var(--border-light);
             display: flex;
             flex-direction: column;
@@ -125,7 +125,7 @@
 
         /* Main Body Styling */
         .main-body {
-            padding: 24px 35px 24px 30px; /* Slightly reduced */
+            padding: 20px 35px 20px 30px; /* Reduced vertical padding */
         }
 
         /* Section Titles */
@@ -135,7 +135,7 @@
             color: var(--primary-text);
             text-transform: uppercase;
             letter-spacing: 1px;
-            margin-bottom: 10px; /* Slightly reduced */
+            margin-bottom: 8px; /* Reduced */
             display: flex;
             align-items: center;
             gap: 8px;
@@ -150,14 +150,14 @@
         }
 
         .sidebar .section-title {
-            margin-top: 22px; /* Slightly reduced */
+            margin-top: 18px; /* Reduced */
         }
         .sidebar .section-title:first-child {
             margin-top: 0;
         }
 
         .main-body .section-title {
-            margin-top: 18px; /* Slightly reduced */
+            margin-top: 14px; /* Reduced */
         }
         .main-body .section-title:first-child {
             margin-top: 0;
@@ -166,7 +166,7 @@
         /* General Typography */
         p, li {
             font-size: 10.5px; 
-            line-height: 1.6; 
+            line-height: 1.5; /* Reduced from 1.6 to save space */
             color: var(--secondary-text);
         }
 
@@ -176,7 +176,7 @@
         }
 
         li {
-            margin-bottom: 5px; 
+            margin-bottom: 4px; /* Reduced */
         }
 
         b {
@@ -186,7 +186,7 @@
 
         /* Entry Blocks */
         .entry {
-            margin-bottom: 12px; /* Slightly reduced */
+            margin-bottom: 10px; /* Reduced */
         }
 
         .entry-header {
@@ -222,7 +222,7 @@
 
         /* Skills Badges */
         .skill-category {
-            margin-bottom: 12px; /* Slightly reduced */
+            margin-bottom: 10px; /* Reduced */
         }
 
         .skill-category-title {
@@ -253,7 +253,7 @@
 
         /* Sidebar Specifics */
         .education-block {
-            margin-bottom: 10px; /* Slightly reduced */
+            margin-bottom: 8px; /* Reduced */
         }
         .education-school {
             font-size: 12px; 
@@ -272,7 +272,7 @@
             padding-left: 0;
         }
         .cert-list li {
-            margin-bottom: 8px; /* Slightly reduced */
+            margin-bottom: 8px; 
             position: relative;
             padding-left: 12px; 
         }
@@ -346,7 +346,15 @@
                 <div class="section-title">Education</div>
                 <div class="education-block">
                     <div class="education-school">CGC Jhanjeri</div>
-                    <div class="education-degree">B.Tech in Artificial Intelligence & Data Science</div>
+                    <div class="education-degree">B.Tech in Artificial Intelligence & Data Science<br>CGPA: 8.25</div>
+                </div>
+                <div class="education-block">
+                    <div class="education-school">Sanawar Smart School, Punjab</div>
+                    <div class="education-degree">12th (CBSE) | 2025</div>
+                </div>
+                <div class="education-block">
+                    <div class="education-school">L.A.D.M. D.A.V. Public School, Punjab</div>
+                    <div class="education-degree">10th (CBSE) | 2023</div>
                 </div>
 
                 <div class="section-title">Technical Skills</div>
@@ -393,7 +401,7 @@
             <main class="main-body">
                 
                 <div class="section-title">Professional Summary</div>
-                <p style="text-align: justify; margin-bottom: 12px;">
+                <p style="text-align: justify; margin-bottom: 10px;">
                     Driven B.Tech undergraduate and startup founder specializing in Artificial Intelligence, Data Science, and Web Development. Proven track record of leadership through active roles in technical clubs, securing top placements in competitive hackathons, and engineering practical, AI-integrated software solutions.
                 </p>
 
@@ -459,7 +467,7 @@
                 <div class="entry">
                     <div class="entry-title">Python Systems Engineering</div>
                     <ul>
-                        <li>Engineered a <b>Bank Management System</b>, a <b>Library Management System</b>, and a classic <b>Stone Paper Scissor game</b> entirely from scratch utilizing advanced Python concepts.</li>
+                        <li>Engineered a <a href="https://github.com/Singh08042007/Bank_Management_System"><b>Bank Management System</b></a>, a <a href="https://github.com/Singh08042007/Library_Management_System"><b>Library Management System</b></a>, and a classic <a href="https://github.com/Singh08042007/Stone-Paper-Scissors-Game"><b>Stone Paper Scissor game</b></a> entirely from scratch utilizing advanced Python concepts.</li>
                     </ul>
                 </div>
 
@@ -477,14 +485,16 @@
                     <ul>
                         <li>Developed an <b>Agri Disease Detector App</b> utilizing AI image processing during Vault Heist.</li>
                         <li>Built a <b>Parkinson's Disease Detector</b> for Hack-N-Win 3.0 to assist in medical analysis.</li>
+                        <li>Built <a href="https://paynexus01.vercel.app/"><b>Paynexus</b></a>, an advanced UPI application.</li>
                     </ul>
                 </div>
 
                 <div class="section-title">Hackathons & Awards</div>
-                <ul style="margin-top: 6px;">
+                <ul style="margin-top: 4px;">
                     <li><b>CodeZen Innovate Challenge:</b> Won 1st Position.</li>
-                    <li><b>Vault Heist Hackathon:</b> Secured Top 25 out of 150+ competing teams.</li>
+                    <li><b>Vault Heist Hackathon (CGC University):</b> Secured Top 25 out of 150+ competing teams.</li>
                     <li><b>Hack-N-Win 3.0 (D4 Community):</b> Active Participant and Core Developer.</li>
+                    <li><b>Code Crafter 3.0 (TechVerse Club, CT University):</b> Active Participant.</li>
                 </ul>
 
             </main>
